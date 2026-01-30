@@ -1,0 +1,28 @@
+trial_id,ticker,phase,title,condition,intervention,status,last_update,source,notes
+NCT04136171,IONS,Phase 3,CARDIO-TTRansform eplontersen in ATTR-CM,Transthyretin-mediated amyloid cardiomyopathy,Eplontersen versus placebo plus standard of care,Not recruiting,8/6/2024,clinicaltrials.gov,Landmark cardiovascular outcomes trial in ATTR-CM
+NCT05392114,IONS,Phase 3,Donidalorsen long term safety in HAE,Hereditary angioedema types I and II,Donidalorsen open label prophylaxis,Active,7/21/2025,clinicaltrials.gov,Long term extension after pivotal donidalorsen studies
+NCT05079919,IONS,Phase 3,Olezarsen in severe hypertriglyceridemia,Familial chylomicronemia or severe hypertriglyceridemia,Olezarsen versus placebo,Completed,11/8/2025,clinicaltrials.gov,Key pivotal trial supporting TRYNGOLZA approval in FCS
+,,,,,,,,,
+NCT04868877,MRUS,Phase 1/2,MCLA-129 in advanced solid tumors,Advanced NSCLC and other solid tumors,MCLA-129 monotherapy and combination,Active,10/1/2023,clinicaltrials.gov,Global open label dose escalation and expansion
+NCT03526835,MRUS,Phase 2,MCLA-158 with pembrolizumab in head and neck cancer,Recurrent or metastatic PD-L1 positive head and neck squamous cell carcinoma,Petosemtamab MCLA-158 plus pembrolizumab,Active,5/1/2025,clinicaltrials.gov,Key bispecific EGFR LGR5 program in first line HNSCC
+,,,,,,,,,
+NCT04019704,AXSM,Phase 3,AXS-05 in major depressive disorder,Major depressive disorder,AXS-05 versus placebo,Completed,5/1/2022,clinicaltrials.gov,Registrational efficacy trial for MDD
+NCT04039022,AXSM,Phase 3,Open label long term AXS-05 in MDD,Major depressive disorder,AXS-05 open label treatment,Active,1/1/2024,clinicaltrials.gov,Long term safety and durability follow up in MDD
+NCT06223880,AXSM,Phase 3,AXS-05 relapse prevention in MDD,Major depressive disorder,AXS-05 versus bupropion,Recruiting,6/1/2024,clinicaltrials.gov,Relapse prevention and maintenance of response study
+,,,,,,,,,
+NCT04601051,NTLA,Phase 1,First in human NTLA-2001 in ATTR amyloidosis,Transthyretin amyloidosis cardiomyopathy or polyneuropathy,Single dose NTLA-2001,Active,11/2/2023,clinicaltrials.gov,Initial in vivo CRISPR gene editing trial in ATTR
+NCT06128629,NTLA,Phase 3,MAGNITUDE NTLA-2001 in ATTR-CM,Transthyretin amyloidosis with cardiomyopathy,Single dose NTLA-2001 versus placebo,Suspended,10/27/2025,clinicaltrials.gov,Phase 3 outcomes study currently on FDA clinical hold
+NCT06672237,NTLA,Phase 3,NTLA-2001 in ATTRv polyneuropathy,Hereditary transthyretin amyloidosis with polyneuropathy,Single dose NTLA-2001 versus placebo,Suspended,10/27/2025,clinicaltrials.gov,Companion Phase 3 study in ATTRv PN affected by same safety review
+,,,,,,,,,
+NCT05456880,BEAM,Phase 1/2,BEACON BEAM-101 in severe sickle cell disease,Severe sickle cell disease,Autologous BEAM-101 edited CD34 plus standard conditioning,Recruiting,4/14/2025,clinicaltrials.gov,Flagship ex vivo base edited HSPC program
+NCT06934382,BEAM,Phase 1,BEAM-201 allogeneic CAR T in T cell malignancies,Relapsed or refractory T cell acute lymphoblastic leukemia or lymphoma,BEAM-201 allogeneic CAR T cells,Recruiting,1/1/2025,clinicaltrials.gov,Early stage allogeneic CAR T program targeting CD7
+,,,,,,,,,
+NCT04067336,KURA,Phase 1/2,Ziftomenib in relapsed or refractory NPM1 mutated AML,Relapsed or refractory acute myeloid leukemia with NPM1 mutation,Ziftomenib oral menin inhibitor,Active,9/25/2025,clinicaltrials.gov,Registration enabling KOMET-001 dose expansion cohort
+NCT07007312,KURA,Phase 3,KOMET-017 frontline ziftomenib in AML,Newly diagnosed acute myeloid leukemia with eligible genetic alterations,Ziftomenib plus standard chemotherapy versus placebo plus standard chemotherapy,Recruiting,9/29/2025,clinicaltrials.gov,Pivotal Phase 3 frontline program after Komzifti approval
+,,,,,,,,,
+NCT05403541,IMVT,Phase 3,Batoclimab in generalized myasthenia gravis,Generalized myasthenia gravis,Batoclimab high and low dose versus placebo,Completed,3/19/2025,clinicaltrials.gov,Positive Phase 3 MG study but program focus is shifting to IMVT-1402
+NCT05524571,IMVT,Phase 3,Batoclimab in CIDP,Chronic inflammatory demyelinating polyneuropathy,Batoclimab versus placebo,Completed,1/1/2024,clinicaltrials.gov,Phase 3 efficacy study in CIDP population
+NCT05517447,IMVT,Phase 3,Batoclimab long term extension,Autoimmune indications from feeder batoclimab trials,Batoclimab open label extension,Active,1/1/2024,clinicaltrials.gov,Long term safety extension for batoclimab treated participants
+,,,,,,,,,
+NCT04772885,KYMR,Phase 1,KT-474 IRAK4 degrader in HS and AD,Hidradenitis suppurativa or atopic dermatitis,KT-474 oral IRAK4 degrader,Completed,11/13/2023,clinicaltrials.gov,First in class IRAK4 degrader with proof of mechanism data
+NCT06673667,KYMR,Phase 1,KT-621 STAT6 degrader in healthy volunteers,Healthy male volunteers,KT-621 oral STAT6 degrader,Recruiting,6/2/2025,clinicaltrials.gov,First in human STAT6 degrader study with once daily dosing

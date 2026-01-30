@@ -1,0 +1,110 @@
+scoring:
+  version: "v1.1"
+
+  # Keep the same 0–100 external scale
+  scale: 0-100
+
+  # Slightly rebalance weights so financial doesn't dominate forever,
+  # but still leads while trial/catalyst/perception are sparse.
+  weights:
+    financial: 0.35
+    trial: 0.25
+    catalyst: 0.20
+    perception: 0.20
+
+  # Defaults are used when data is missing.
+  # These should feel "neutral", not punishing or rewarding too much.
+  defaults:
+    financial: 0.50   # neutral financial health
+    trial: 0.30       # early-to-mid pipeline
+    catalyst: 0.30    # some catalyst potential, not zero
+    perception: 0.50  # neutral perception
+
+  financial:
+    # v1.0: market_cap_min=0, market_cap_max=auto (linear scaling)
+    # v1.1: introduce optional log scaling for more stable behavior
+    market_cap_min: 0
+    market_cap_max: auto
+
+    # NEW (v1.1): optional log scaling for market cap
+    # If enabled in the engine, it will:
+    #   log_mc = log10(market_cap)
+    #   normalize between [log_min, log_max]
+    # This compresses mega-caps and avoids tiny caps being crushed to 0.
+    use_log_market_cap: true
+    log_market_cap_min: 7.0    # ~ $10M
+    log_market_cap_max: 12.0   # ~ $1T
+
+    # Price / 52-week high ratio behavior
+    # v1.0: [0.0, 1.0] linear; v1.1 widens and clamps to reduce over-sensitivity.
+    price_ratio_min: 0.3       # below 30% of 52-week high → floored
+    price_ratio_max: 1.1       # slight allowance above high before capping
+
+    # Relative weights inside financial_score (still 0–1, engine will normalize)
+    subweights:
+      market_cap: 0.6
+      price_ratio: 0.4
+
+  trial:
+    # Slight adjustments to phase scores for smoother transitions.
+    phase_scores:
+      Preclinical: 0.20
+      Phase 1:     0.40
+      Phase 2:     0.60
+      Phase 3:     0.80
+      Pivotal:     0.90
+      Approved:    1.00
+
+    # Penalties for bad statuses – slightly stronger than v1.0
+    bad_status_penalty:
+      Terminated: -0.40
+      Suspended:  -0.25
+      "On Hold":  -0.20
+
+    # If phase is missing/unknown but there is at least one trial,
+    # treat it like an early-phase program.
+    missing_phase_default: 0.30
+
+    # Clamp the final normalized value before scaling to 0–100.
+    min_score: 0.0
+    max_score: 1.0
+
+  catalyst:
+    # Baseline scores for having vs not having a primary catalyst.
+    # v1.0: has_primary=1.0, no_primary=0.3
+    # v1.1: keep this shape but add optional timing scaling.
+    has_primary: 1.0
+    no_primary: 0.3
+
+    # Optional timing-based adjustment (for when expected_date is available).
+    # This does NOT add fields to the schema — it just uses existing dates
+    # if/when you start populating them.
+    timing:
+      enabled: false        # keep false until you have dates populated
+      soon_days: 90         # days to event considered "soon"
+      far_days: 365         # days to event considered "far"
+      soon_boost: 0.10      # add up to +0.10 for very near-term events
+      far_penalty: -0.05    # subtract up to -0.05 for very distant events
+
+      # Clamp final catalyst value before scaling.
+      min_score: 0.0
+      max_score: 1.0
+
+  perception:
+    # v1.0: gap_min=-4, gap_max=+4, mapped linearly to [0,1].
+    gap_min: -4
+    gap_max: 4
+
+    # Confidence is typically 1–5. We map this to how strongly
+    # the gap can pull the score away from neutral.
+    confidence_min: 1
+    confidence_max: 5
+
+    # How much we allow perception_gap to influence the final score at max confidence.
+    # At confidence=5, perception can move a name strongly away from 50.
+    # At low confidence, we pull it back toward neutral.
+    max_influence: 0.5   # 0.5 means gap can move you halfway to the extremes
+
+    # Clamp the final normalized value before scaling.
+    min_score: 0.0
+    max_score: 1.0

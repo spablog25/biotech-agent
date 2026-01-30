@@ -1,0 +1,43 @@
+ticker,name,universe_tier,therapeutic_area,market_cap_band,notes
+IONS,Ionis Pharmaceuticals,CORE,rare_disease;RNA,MID,pilot_name
+AXSM,Axsome Therapeutics,CORE,CNS;depression,MID,pilot_name
+MRUS,Merus N.V.,CORE,oncology,SMALL,pilot_name
+IMVT,Immunovant,CORE,autoimmune,MID,pilot_name
+KYMR,Kymera Therapeutics,CORE,protein_degradation;inflammation,SMALL,pilot_name
+CRSP,CRISPR Therapeutics,CORE,gene_editing;rare_disease,MID,pilot_name
+NTLA,Intellia Therapeutics,CORE,gene_editing,MID,pilot_name
+BEAM,Beam Therapeutics,CORE,gene_editing,MID,pilot_name
+KURA,Kura Oncology,WATCH,oncology,SMALL,pilot_name
+AUPH,Aurinia Pharmaceuticals,WATCH,autoimmune;nephrology,SMALL,pilot_name
+VRTX,Vertex Pharmaceuticals,CORE,rare_disease;CF,MEGA,
+REGN,Regeneron Pharmaceuticals,CORE,oncology;immunology,MEGA,
+AMGN,Amgen,CORE,oncology;immunology,MEGA,
+GILD,Gilead Sciences,CORE,virology;oncology,MEGA,
+BIIB,Biogen,WATCH,neurology;CNS,LARGE,
+ABBV,AbbVie,WATCH,immunology;oncology,MEGA,
+SRPT,Sarepta Therapeutics,CORE,gene_therapy;neuromuscular,MID,
+ALNY,Alnylam Pharmaceuticals,CORE,rare_disease;RNA,MID,
+NBIX,Neurocrine Biosciences,CORE,CNS;movement_disorders,MID,
+BMRN,BioMarin Pharmaceutical,CORE,rare_disease,MID,
+INCY,Incyte,WATCH,oncology;inflammation,MID,
+EXEL,Exelixis,WATCH,oncology,MID,
+HALO,Halozyme Therapeutics,WATCH,drug_delivery;oncology,MID,
+FATE,Fate Therapeutics,WATCH,cell_therapy;oncology,SMALL,
+EDIT,Editas Medicine,LOW,gene_editing,SMALL,
+ACAD,ACADIA Pharmaceuticals,WATCH,CNS;psychiatry,MID,
+ITCI,Intra-Cellular Therapies,WATCH,CNS;psychiatry,MID,
+XENE,Xenon Pharmaceuticals,WATCH,neurology;CNS,SMALL,
+RVNC,Revance Therapeutics,LOW,aesthetics;neurology,SMALL,
+RCUS,Arcus Biosciences,WATCH,oncology;IO,SMALL,
+BLUE,bluebird bio,LOW,gene_therapy;rare_disease,SMALL,
+VYGR,Voyager Therapeutics,LOW,gene_therapy;CNS,SMALL,
+ADVM,Adverum Biotechnologies,LOW,gene_therapy;ophthalmology,MICRO,
+DNLI,Denali Therapeutics,CORE,neurology;neurodegeneration,MID,
+VKTX,Viking Therapeutics,WATCH,metabolic;NASH,SMALL,
+RVMD,Revolution Medicines,WATCH,oncology;RAS_pathway,SMALL,
+KPTI,Karyopharm Therapeutics,LOW,oncology,SMALL,
+ARGX,argenx,WATCH,autoimmune,MID,
+IMCR,Immunocore,WATCH,oncology;TCR,MID,
+CRNX,Crinetics Pharmaceuticals,LOW,endocrinology;rare_disease,SMALL,
+IMTX,Immatics,LOW,oncology;TCR,SMALL,
+ARVN,Arvinas,LOW,protein_degradation;oncology,SMALL,

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/d638cabf-5574-4a62-b935-bcd230c427fa/console.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/d638cabf-5574-4a62-b935-bcd230c427fa/console_1.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/d638cabf-5574-4a62-b935-bcd230c427fa/console_2.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/integrity_checks.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/narratives.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/suggestions.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__bootstrap_universe.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__core_missing_mvtr.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__counts_by_tier.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__mvtr_rule.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__phase_distribution.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__staleness_top.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__status_distribution.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__universe_missing_mvtr.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trials.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/commands/universe_checks.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/notebook/sql_gpt_learning.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+    <file url="file://$PROJECT_DIR$/sql/notebook/sql_learning_notebook.sql" value="d638cabf-5574-4a62-b935-bcd230c427fa" />
+  </component>
+</project>

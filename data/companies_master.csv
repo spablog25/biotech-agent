@@ -1,0 +1,21 @@
+ticker,name,platform,category,price,market_cap,fifty_two_week_high,fifty_two_week_low,primary_catalyst_id,primary_catalyst_type,primary_catalyst_phase,primary_catalyst_description,primary_catalyst_expected_date,primary_catalyst_confidence
+IONS,Ionis Pharmaceuticals,RNA-ASO,Platform Innovator,79.58000183105469,12889922491.523972,83.61000061035156,23.950000762939453,CAT_IONS_2025_DONI_LTS,Label expansion,Phase 3,Updated long term safety data and potential label refinement for donidalorsen in HAE,12/31/2025,medium
+AVDX,Avidity Biosciences,RNA-AOC,Platform Innovator,10.0,2076987530.0,11.404999732971191,6.605000019073486,,,,,,
+NTLA,Intellia Therapeutics,GE-CRISPR,Platform Innovator,9.475000381469728,1097488593.0356102,28.25,5.900000095367432,CAT_NTLA_2026_ATTRCM_PATH,Regulatory,Phase 3,Regulatory clarity and path forward for NTLA 2001 in ATTR CM after safety review,12/31/2026,medium
+KURA,Kura Oncology,SMOL-Oncology,Underfollowed Catalyst,10.56999969482422,919775138.704361,12.489999771118164,5.409999847412109,CAT_KURA_2025_ZIF_LABEL,Commercial,Phase 2,Early launch and label utilization data for Komzifti in NPM1 mutated AML,12/31/2025,medium
+AXSM,Axsome Therapeutics,CNS-SMOL,Underfollowed Catalyst,148.63999938964844,7493334778.830566,152.94000244140625,75.55999755859375,CAT_AXSM_2026_NEW_INDICATION,Development decision,Phase 2,Go or no go decision on new CNS indication for an AXS asset,3/31/2026,medium
+BEAM,Beam Therapeutics,GE-BE,Gene Editing,27.43000030517578,2783457744.887696,35.25,13.524999618530272,CAT_BEAM_2026_BEAM201_DOSE,Clinical update,Phase 1,Dose escalation data for BEAM 201 allogeneic CAR T in T cell malignancies,3/31/2026,medium
+ARVN,Arvinas,PROTAC,Platform Innovator,12.649999618530272,928732548.74341,22.479999542236328,5.900000095367432,,,,,,
+KYMR,Kymera Therapeutics,TPD,Platform Innovator,88.12999725341797,6340867551.896095,103.0,19.44499969482422,CAT_KYMR_2025_KT474_PATH,Development decision,Phase 2,Strategic decision around KT 474 development path after HS and AD data and partner priorities,12/31/2025,medium
+CRSP,CRISPR Therapeutics,GE-CRISPR,Gene Editing,58.75,5598888688.75,78.4800033569336,30.040000915527344,,,,,,
+EDIT,Editas Medicine,GE-CRISPR,Gene Editing,2.5850000381469727,252344239.82385635,4.537000179290772,0.9100000262260436,,,,,,
+IMVT,Immunovant,ABx-IMM,Underfollowed Catalyst,25.799999237060547,4522134237.074623,29.100000381469727,12.720000267028809,CAT_IMVT_2026_1402_PIV_START,Development decision,Phase 3,Pivotal trial initiation decision for IMVT 1402 in prioritized autoimmune indication,3/31/2026,medium
+APLS,Apellis Pharmaceuticals,IMM-C3,Platform Innovator,25.239999771118164,3193496473.360676,35.70500183105469,16.100000381469727,,,,,,
+SRPT,Sarepta Therapeutics,GT-AAV,Platform Innovator,21.63500022888184,2267070814.728884,129.83999633789062,10.420000076293944,,,,,,
+RGNX,RegenXBio,GT-AAV,Underfollowed Catalyst,13.05500030517578,660884403.1789398,13.989999771118164,5.034999847412109,,,,,,
+IMTX,Immatics,CellTx-TCR,Platform Innovator,9.94499969482422,1333264738.4919662,12.40999984741211,3.299999952316284,,,,,,
+MRUS,Merus,ABx-Bispecific,Underfollowed Catalyst,96.62000274658205,7328354256.820488,96.83000183105467,33.189998626708984,CAT_MRUS_2026_MCLA158_STRAT,Clinical readout,Phase 2,Randomized data for petosemtamab MCLA 158 plus pembrolizumab in first line HNSCC,6/30/2026,medium
+POINT,POINT Biopharma,RadioPharm,Underfollowed Catalyst,,,,,,,,,,
+VTYX,Ventyx Biosciences,SMOL-IMM,Underfollowed Catalyst,8.579999923706055,612257108.595768,10.54800033569336,0.7829999923706055,,,,,,
+AUPH,Aurinia Pharmaceuticals,IMM,Underfollowed Catalyst,15.800000190734863,2083080857.346591,16.479999542236328,6.550000190734863,,,,,,
+ANNX,Annexon,IMM-C3,Underfollowed Catalyst,5.070000171661377,755713332.1171374,5.659999847412109,1.284999966621399,,,,,,

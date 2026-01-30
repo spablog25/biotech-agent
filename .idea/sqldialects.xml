@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/sql/commands/integrity_checks.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/narratives.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/suggestions.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__bootstrap_universe.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__core_missing_mvtr.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__counts_by_tier.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__mvtr_rule.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__phase_distribution.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__staleness_top.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__status_distribution.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trial_coverage__universe_missing_mvtr.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/trials.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/commands/universe_checks.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/notebook/sql_gpt_learning.sql" dialect="SQLite" />
+    <file url="file://$PROJECT_DIR$/sql/notebook/sql_learning_notebook.sql" dialect="SQLite" />
+  </component>
+</project>

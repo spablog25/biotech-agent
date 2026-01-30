@@ -1,0 +1,4 @@
+id,narrative_id,suggestion_type,status,is_valid,errors,warnings
+1,10,IMPROVE_WHY_IT_MATTERS,PENDING,True,,
+2,10,ADD_TAGS,PENDING,True,,
+3,10,CHECK_TYPE,PENDING,True,,NO_TYPE_CHANGE

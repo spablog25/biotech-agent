@@ -1,0 +1,3 @@
+trial_id,ticker,phase,title,condition,intervention,status,last_update,source,notes
+NCT00000001,VRTX,Phase 2,Test Study in CF,Cystic Fibrosis,Drug X,Recruiting,1/10/2025,CT.gov,Initial load
+NCT00000002,VRTX,Phase 3,Another Study,CF,Drug Y,Completed,12/5/2024,CT.gov,

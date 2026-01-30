@@ -1,0 +1,9 @@
+ticker,catalyst_id,as_of,consensus_view,our_view,perception_gap,confidence_in_gap,narrative_summary,sentiment_raw_text,narrative_type,why_it_matters,confidence_reason,source_notes,source_links,tags
+IONS,PH3_LUPUS,11/28/2025,NEGATIVE,POSITIVE,0.4,3,Street is scared of Phase 3 lupus readout; we see upside.,Sell-side notes from JPM 2025,TRIAL,"If positive, this becomes standard of care.",We reviewed protocol; risk is over-discounted.,Consensus from 3 brokers,https://example.com/report1,"lupus,phase3,platform"
+IONS,,11/28/2025,MIXED,POSITIVE,0.2,2,Platform perception mixed; we think optionality is underappreciated.,,PLATFORM,Deeper pipeline may justify multiple expansion.,We track early-stage assets closely.,Broker conference + mgmt fireside,,"platform,optional"
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,

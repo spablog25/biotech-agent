@@ -1,0 +1,31 @@
+ticker,catalyst_id,trial_id,catalyst_type,phase,description,expected_date,confidence,source,status,notes,last_reviewed
+IONS,CAT_IONS_2026_ATTRCM,NCT04136171,Clinical readout,Phase 3,Key cardiovascular outcomes data from CARDIO TTRansform eplontersen in ATTR CM,6/30/2026,high,Slice8_manual,Planned,Approximate mid 2026 timing,11/28/2025
+IONS,CAT_IONS_2025_DONI_LTS,NCT05392114,Label expansion,Phase 3,Updated long term safety data and potential label refinement for donidalorsen in HAE,12/31/2025,medium,Slice8_manual,Planned,Calendar date is an approximate year end placeholder,11/28/2025
+IONS,CAT_IONS_2025_OLEZ_SHTG,NCT05079919,Commercial,Phase 3,Post launch TRYNGOLZA olezarsen FCS outcomes and payer uptake metrics,3/31/2025,medium,Slice8_manual,Completed,Anchors commercial follow through after initial launch,11/28/2025
+,,,,,,,,,,,
+MRUS,CAT_MRUS_2025_MCLA129_UPD,NCT04868877,Clinical update,Phase 1/2,Updated dose expansion data for MCLA 129 in EGFR altered NSCLC and other solid tumors,11/30/2025,medium,Slice8_manual,Planned,Timing is approximate for next major data cut,11/28/2025
+MRUS,CAT_MRUS_2026_MCLA158_STRAT,NCT03526835,Clinical readout,Phase 2,Randomized data for petosemtamab MCLA 158 plus pembrolizumab in first line HNSCC,6/30/2026,medium,Slice8_manual,Planned,Key value inflection for bispecific EGFR LGR5 program,11/28/2025
+,,,,,,,,,,,
+AXSM,CAT_AXSM_2025_MDD_RELAPSE,NCT06223880,Clinical readout,Phase 3,Relapse prevention results for AXS 05 versus bupropion in major depressive disorder,9/30/2025,high,Slice8_manual,Recruiting,Important maintenance of effect readout in MDD,11/28/2025
+AXSM,CAT_AXSM_2025_MDD_LTS,NCT04039022,Label expansion,Phase 3,Long term safety data cut for AXS 05 in MDD supporting broader use,6/30/2025,medium,Slice8_manual,Active,Supports risk benefit view for payers and prescribers,11/28/2025
+AXSM,CAT_AXSM_2026_NEW_INDICATION,,Development decision,Phase 2,Go or no go decision on new CNS indication for an AXS asset,3/31/2026,medium,Slice8_manual,Planned,Abstract pipeline optionality catalyst not tied to specific trial id,11/28/2025
+,,,,,,,,,,,
+NTLA,CAT_NTLA_2026_ATTRCM_PATH,NCT06128629,Regulatory,Phase 3,Regulatory clarity and path forward for NTLA 2001 in ATTR CM after safety review,12/31/2026,medium,Slice8_manual,On hold,Expected timing coarse due to current clinical hold,11/28/2025
+NTLA,CAT_NTLA_2026_ATTRV_PATH,NCT06672237,Regulatory,Phase 3,Resolution of clinical hold and strategy update for NTLA 2001 in hereditary ATTR polyneuropathy,12/31/2026,medium,Slice8_manual,On hold,Parallel path to cardiomyopathy program,11/28/2025
+NTLA,CAT_NTLA_2025_NEW_IN_VIVO,,Platform update,Phase 1,First clinical data from next generation in vivo CRISPR program beyond ATTR,10/31/2025,medium,Slice8_manual,Planned,Generic in vivo platform readout placeholder,11/28/2025
+,,,,,,,,,,,
+BEAM,CAT_BEAM_2025_BEAM101_UPD,NCT05456880,Clinical update,Phase 1/2,Updated BEACON BEAM 101 sickle cell disease data including durability and safety,9/30/2025,medium,Slice8_manual,Recruiting,Central to ex vivo base editing value story,11/28/2025
+BEAM,CAT_BEAM_2026_BEAM201_DOSE,NCT06934382,Clinical update,Phase 1,Dose escalation data for BEAM 201 allogeneic CAR T in T cell malignancies,3/31/2026,medium,Slice8_manual,Recruiting,Early proof of concept in allogeneic CAR T setting,11/28/2025
+BEAM,CAT_BEAM_2026_PLATFORM_DAY,,Platform update,Preclinical,Broader base editing platform update with new pipeline entrants,6/30/2026,medium,Slice8_manual,Planned,Internal placeholder for future investor day style update,11/28/2025
+,,,,,,,,,,,
+KURA,CAT_KURA_2026_KOMET017_INT,NCT07007312,Clinical readout,Phase 3,Interim efficacy analysis for KOMET 017 frontline ziftomenib in AML,9/30/2026,high,Slice8_manual,Recruiting,Key inflection after Komzifti approval in R R disease,11/28/2025
+KURA,CAT_KURA_2025_ZIF_LABEL,NCT04067336,Commercial,Phase 2,Early launch and label utilization data for Komzifti in NPM1 mutated AML,12/31/2025,medium,Slice8_manual,Active,Commercial execution data point rather than trial outcome,11/28/2025
+KURA,CAT_KURA_2025_COMBO_DATA,,Clinical update,Phase 1/2,Additional ziftomenib combination data with standard backbones in AML,10/31/2025,medium,Slice8_manual,Active,Represents confidence in combo use case,11/28/2025
+,,,,,,,,,,,
+IMVT,CAT_IMVT_2025_1402_MG_READ,,Clinical readout,Phase 2,First MG efficacy data for IMVT 1402 with focus on safety and lipid profile,11/30/2025,high,Slice8_manual,Recruiting,Important proof of concept for next generation FcRn asset,11/28/2025
+IMVT,CAT_IMVT_2026_1402_PIV_START,,Development decision,Phase 3,Pivotal trial initiation decision for IMVT 1402 in prioritized autoimmune indication,3/31/2026,medium,Slice8_manual,Planned,Signals confidence in moving asset into registration track,11/28/2025
+IMVT,CAT_IMVT_2025_STRATEGY_DAY,,Strategy update,NA,Corporate update on batoclimab portfolio rationalization and IMVT 1402 focus,9/30/2025,medium,Slice8_manual,Planned,High level catalyst more about positioning than data,11/28/2025
+,,,,,,,,,,,
+KYMR,CAT_KYMR_2025_KT474_PATH,NCT04772885,Development decision,Phase 2,Strategic decision around KT 474 development path after HS and AD data and partner priorities,12/31/2025,medium,Slice8_manual,Planned,Reflects partner and internal views on next steps,11/28/2025
+KYMR,CAT_KYMR_2026_KT621_FIH,NCT06673667,Clinical readout,Phase 1,First in human data for KT 621 STAT6 degrader in healthy volunteers,6/30/2026,medium,Slice8_manual,Recruiting,Initial human pharmacokinetic and pharmacodynamic readout,11/28/2025
+KYMR,CAT_KYMR_2026_PIPELINE_DAY,,Platform update,Preclinical,Kymera pipeline and degrader platform day with new IRAK STAT and undisclosed targets,9/30/2026,medium,Slice8_manual,Planned,Internal placeholder for broader platform communication,11/28/2025

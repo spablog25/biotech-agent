@@ -1,0 +1,43 @@
+ticker,universe_tier,trial_count_total,mvtr_count,has_coverage,missing_reason,phases_present,statuses_present,latest_last_update,staleness_bucket,source_set
+IONS,CORE,3,3,Y,,Phase 3,Active|Completed|Not recruiting,2025-11-08,<=6mo,clinicaltrials.gov
+AXSM,CORE,3,3,Y,,Phase 3,Active|Completed|Recruiting,2024-06-01,>12mo,clinicaltrials.gov
+MRUS,CORE,2,2,Y,,Phase 1/2|Phase 2,Active,2025-05-01,6-12mo,clinicaltrials.gov
+IMVT,CORE,3,3,Y,,Phase 3,Active|Completed,2025-03-19,6-12mo,clinicaltrials.gov
+KYMR,CORE,2,2,Y,,Phase 1,Completed|Recruiting,2025-06-02,6-12mo,clinicaltrials.gov
+CRSP,CORE,0,0,N,NO_ROWS,,,,UNKNOWN,
+NTLA,CORE,3,3,Y,,Phase 1|Phase 3,Active|Suspended,2025-10-27,<=6mo,clinicaltrials.gov
+BEAM,CORE,2,2,Y,,Phase 1|Phase 1/2,Recruiting,2025-04-14,6-12mo,clinicaltrials.gov
+KURA,WATCH,2,2,Y,,Phase 1/2|Phase 3,Active|Recruiting,2025-09-29,<=6mo,clinicaltrials.gov
+AUPH,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+VRTX,CORE,2,2,Y,,Phase 2|Phase 3,Completed|Recruiting,2025-01-10,6-12mo,CT.gov
+REGN,CORE,0,0,N,NO_ROWS,,,,UNKNOWN,
+AMGN,CORE,0,0,N,NO_ROWS,,,,UNKNOWN,
+GILD,CORE,0,0,N,NO_ROWS,,,,UNKNOWN,
+BIIB,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+ABBV,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+SRPT,CORE,0,0,N,NO_ROWS,,,,UNKNOWN,
+ALNY,CORE,0,0,N,NO_ROWS,,,,UNKNOWN,
+NBIX,CORE,0,0,N,NO_ROWS,,,,UNKNOWN,
+BMRN,CORE,0,0,N,NO_ROWS,,,,UNKNOWN,
+INCY,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+EXEL,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+HALO,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+FATE,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+EDIT,LOW,0,0,N,NO_ROWS,,,,UNKNOWN,
+ACAD,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+ITCI,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+XENE,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+RVNC,LOW,0,0,N,NO_ROWS,,,,UNKNOWN,
+RCUS,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+BLUE,LOW,0,0,N,NO_ROWS,,,,UNKNOWN,
+VYGR,LOW,0,0,N,NO_ROWS,,,,UNKNOWN,
+ADVM,LOW,0,0,N,NO_ROWS,,,,UNKNOWN,
+DNLI,CORE,0,0,N,NO_ROWS,,,,UNKNOWN,
+VKTX,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+RVMD,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+KPTI,LOW,0,0,N,NO_ROWS,,,,UNKNOWN,
+ARGX,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+IMCR,WATCH,0,0,N,NO_ROWS,,,,UNKNOWN,
+CRNX,LOW,0,0,N,NO_ROWS,,,,UNKNOWN,
+IMTX,LOW,0,0,N,NO_ROWS,,,,UNKNOWN,
+ARVN,LOW,0,0,N,NO_ROWS,,,,UNKNOWN,

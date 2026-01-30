@@ -1,0 +1,21 @@
+ticker,name,platform,category,market_cap_bucket,lead_asset,phase,key_catalyst,catalyst_date,notes
+IONS,Ionis Pharmaceuticals,RNA-ASO,Platform Innovator,mid-cap,Various,Phase 2/3,Multiple data readouts,,Flagship antisense oligonucleotide (ASO) platform with multiple partnered programs.
+AVDX,Avidity Biosciences,RNA-AOC,Platform Innovator,small-cap,AOC 1001,Phase 2,DM1 efficacy data,,Antibody-oligonucleotide conjugate (AOC) platform targeting muscle tissue.
+NTLA,Intellia Therapeutics,GE-CRISPR,Platform Innovator,mid-cap,NTLA-2001,Phase 2,Updated HAE in vivo CRISPR data,,In vivo CRISPR gene editing platform.
+KURA,Kura Oncology,SMOL-Oncology,Underfollowed Catalyst,small-cap,Ziftomenib,Phase 2/3,Menin inhibitor data,,Small-molecule oncology platform targeting menin.
+AXSM,Axsome Therapeutics,CNS-SMOL,Underfollowed Catalyst,mid-cap,AXS-05,Phase 3,Additional CNS indication readout,,CNS-focused platform with multiple late-stage assets.
+BEAM,Beam Therapeutics,GE-BE,Gene Editing,mid-cap,BEAM-101,Phase 1/2,First-in-human base editing data,,Base editing platform with multiple genetic disease programs.
+ARVN,Arvinas,PROTAC,Platform Innovator,mid-cap,ARV-471,Phase 3,ER+ breast cancer data,,Targeted protein degradation (PROTAC) platform.
+KYMR,Kymera Therapeutics,TPD,Platform Innovator,small-cap,KT-474,Phase 2,Inflammatory disease readout,,Targeted protein degradation (TPD) platform in immunology.
+CRSP,CRISPR Therapeutics,GE-CRISPR,Gene Editing,mid-cap,CTX001,Phase 3/Post,Exa-cel follow-on data,,Ex vivo CRISPR platform in hemoglobinopathies and oncology.
+EDIT,Editas Medicine,GE-CRISPR,Gene Editing,small-cap,EDIT-301,Phase 1/2,Hematology data,,Turnaround CRISPR platform with early clinical data.
+IMVT,Immunovant,ABx-IMM,Underfollowed Catalyst,mid-cap,IMVT-1402,Phase 2/3,Autoimmune trial updates,,FcRn antibody platform in autoimmune.
+APLS,Apellis Pharmaceuticals,IMM-C3,Platform Innovator,mid-cap,Empaveli/Syfovre,Post-approval,Label/expansion catalysts,,Complement C3 inhibition platform across indications.
+SRPT,Sarepta Therapeutics,GT-AAV,Platform Innovator,mid-cap,Elevidys,Post-approval,Follow-on DMD data/FDA updates,,AAV gene therapy platform in neuromuscular disease.
+RGNX,RegenXBio,GT-AAV,Underfollowed Catalyst,small-cap,RGX-314,Phase 3,Wet AMD/similar trial data,,AAV gene therapy platform with partnered + owned programs.
+IMTX,Immatics,CellTx-TCR,Platform Innovator,small-cap,IMA203,Phase 1/2,TCR-T solid tumor data,,TCR-T cell therapy platform for solid tumors.
+MRUS,Merus,ABx-Bispecific,Underfollowed Catalyst,small-cap,Zenocutuzumab,Phase 2/3,Bispecific antibody oncology data,,Bispecific antibody platform.
+POINT,POINT Biopharma,RadioPharm,Underfollowed Catalyst,small-cap,PNT2002,Phase 3,Radiopharma prostate cancer readout,,Radiopharmaceutical oncology platform.
+VTYX,Ventyx Biosciences,SMOL-IMM,Underfollowed Catalyst,small-cap,VTX002/VTX2735,Phase 2,Inflammatory disease readouts,,Small molecule immunology platform.
+AUPH,Aurinia Pharmaceuticals,IMM,Underfollowed Catalyst,small-cap,Lupkynis,Post-approval,New data/label/BD catalysts,,Immunology platform around LN and related indications.
+ANNX,Annexon,IMM-C3,Underfollowed Catalyst,small-cap,ANX005/ANX007,Phase 2/3,Complement-mediated disease data,,Complement pathway platform.

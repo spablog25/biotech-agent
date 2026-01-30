@@ -1,0 +1,56 @@
+[
+  {
+    "narrative_id": 10,
+    "suggestion_type": "IMPROVE_WHY_IT_MATTERS",
+    "payload": {
+      "reason": "Clarify why the PH3 lupus trial is decisive for IONS.",
+      "model_metadata": {
+        "model": "HUMAN_SG",
+        "confidence": 1.0
+      },
+      "original_text": "If positive, this becomes standard of care.",
+      "proposed_text": "If the PH3 lupus trial reads out positive, this likely becomes standard of care and could structurally re-rate IONS.",
+      "diff_summary": "Made the standard-of-care implication more explicit and tied it directly to IONS re-rating.",
+      "flags": {
+        "length_changed": true,
+        "tone_changed": false,
+        "added_risks": false,
+        "added_opportunities": true
+      }
+    }
+  },
+  {
+    "narrative_id": 10,
+    "suggestion_type": "ADD_TAGS",
+    "payload": {
+      "reason": "Add mechanism and trial context tags for the PH3 lupus program.",
+      "model_metadata": {
+        "model": "HUMAN_SG",
+        "confidence": 1.0
+      },
+      "proposed_tags": [
+        "lupus",
+        "phase_3",
+        "standard_of_care",
+        "ions_pipeline"
+      ],
+      "existing_tags_snapshot": [],
+      "notes": "Initial tag set for PH3 lupus standard-of-care trial."
+    }
+  },
+  {
+    "narrative_id": 10,
+    "suggestion_type": "CHECK_TYPE",
+    "payload": {
+      "reason": "This reads like a binary trial outcome rather than a general thesis.",
+      "model_metadata": {
+        "model": "HUMAN_SG",
+        "confidence": 0.9
+      },
+      "current_type": "TRIAL",
+      "proposed_type": "TRIAL",
+      "rationale": "Keep it classified as TRIAL for now; future suggestions may split out thesis vs trial-specific upside.",
+      "confidence_bucket": "MEDIUM"
+    }
+  }
+]
